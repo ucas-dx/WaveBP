@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/wavebp.png" width="162" alt="WaveBP logo, two interwoven waves connecting graph nodes">
+  <img src="assets/wavebp.png" width="190" alt="WaveBP: a seven-node graph with a coral hub woven into a blue and turquoise W">
   <h1>WaveBP</h1>
   <strong>An In-Context Graph Foundation Model via Wave Encoding and Decoding</strong>
   <br><br>
