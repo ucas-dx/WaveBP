@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="292" viewBox="0 0 1160 292" role="img" aria-labelledby="title desc">
+<title id="title">The same edge before and after prediction</title>
+<desc id="desc">Two nodes differ in their input features. A neighbor assigned class B can support class A when A–B connections are common.</desc>
+<rect x="0" y="0" width="1160" height="292" rx="23" fill="#102544" stroke="none" stroke-width="1"/>
+<path d="M580 30 V262" fill="none" stroke="#354965" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="34" y="43" fill="#a3baff" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">BEFORE INFERENCE</text>
+<text x="34" y="81" fill="#fff" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">Preserve a difference</text>
+<text x="614" y="43" fill="#49dfcf" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">AFTER INFERENCE</text>
+<text x="614" y="81" fill="#fff" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">Interpret a prediction</text>
+<path d="M154 160h266" fill="none" stroke="#9eacc1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="148" cy="160" r="26" fill="#2046de" stroke="#bdcefd" stroke-width="3"/>
+<circle cx="426" cy="160" r="26" fill="#2046de" stroke="#bdcefd" stroke-width="3"/>
+<path d="M734 160h266" fill="none" stroke="#9eacc1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="728" cy="160" r="26" fill="#ff7855" stroke="#bdcefd" stroke-width="0"/>
+<circle cx="1006" cy="160" r="26" fill="#2046de" stroke="#bdcefd" stroke-width="0"/>
+<text x="148" y="167" fill="white" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">u</text>
+<text x="426" y="167" fill="white" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">v</text>
+<rect x="40" y="170" width="11" height="18" rx="3" fill="#9fb7fa" stroke="none" stroke-width="1"/>
+<rect x="55" y="145" width="11" height="43" rx="3" fill="#9fb7fa" stroke="none" stroke-width="1"/>
+<rect x="70" y="163" width="11" height="25" rx="3" fill="#9fb7fa" stroke="none" stroke-width="1"/>
+<rect x="85" y="180" width="11" height="8" rx="3" fill="#9fb7fa" stroke="none" stroke-width="1"/>
+<rect x="100" y="176" width="11" height="12" rx="3" fill="#9fb7fa" stroke="none" stroke-width="1"/>
+<rect x="470" y="176" width="11" height="12" rx="3" fill="#9fb7fa" stroke="none" stroke-width="1"/>
+<rect x="485" y="181" width="11" height="7" rx="3" fill="#9fb7fa" stroke="none" stroke-width="1"/>
+<rect x="500" y="169" width="11" height="19" rx="3" fill="#9fb7fa" stroke="none" stroke-width="1"/>
+<rect x="515" y="147" width="11" height="41" rx="3" fill="#9fb7fa" stroke="none" stroke-width="1"/>
+<rect x="530" y="160" width="11" height="28" rx="3" fill="#9fb7fa" stroke="none" stroke-width="1"/>
+<path d="M215 160h16c15 0 20-38 34-38s28 76 42 76 20-38 35-38h16" fill="none" stroke="#48e3d6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="728" y="168" fill="#102544" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">A</text>
+<text x="1006" y="168" fill="#fff" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">B</text>
+<path d="M974 160H765l12-10m-12 10 12 10" fill="none" stroke="#48e3d6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="870" y="141" fill="#48e3d6" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle">B supports A</text>
+<text x="34" y="237" fill="#ebf1fa" font-family="Arial, sans-serif" font-size="21" font-weight="500" text-anchor="start">Averaging two rows can erase a feature</text>
+<text x="34" y="263" fill="#ebf1fa" font-family="Arial, sans-serif" font-size="21" font-weight="500" text-anchor="start">that distinguishes the endpoints.</text>
+<text x="614" y="237" fill="#ebf1fa" font-family="Arial, sans-serif" font-size="21" font-weight="500" text-anchor="start">If A often links to B, evidence for B at v</text>
+<text x="614" y="263" fill="#ebf1fa" font-family="Arial, sans-serif" font-size="21" font-weight="500" text-anchor="start">can strengthen the case for A at u.</text>
+</svg>

@@ -1,0 +1,25 @@
+# Local inputs and artifacts
+/checkpoints/
+/data/
+/results/
+/outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.pkl
+*.npz
+*.zip
+*.log
+*.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.build/
+dist/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store

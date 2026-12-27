@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="386" viewBox="0 0 1160 386" role="img" aria-labelledby="title desc">
+<title id="title">WaveBP in three steps</title>
+<desc id="desc">A multiresolution encoder builds eight tables. One frozen predictor reads them. A wave decoder combines signed messages and class scores.</desc>
+<rect x="0" y="0" width="1160" height="386" rx="24" fill="#f4f7fc" stroke="none" stroke-width="1"/>
+<rect x="20" y="20" width="344" height="346" rx="17" fill="#ffffff" stroke="#dbE4ef" stroke-width="1"/>
+<rect x="41" y="42" width="42" height="28" rx="9" fill="#eaf0ff" stroke="none" stroke-width="1"/>
+<text x="62" y="62" fill="#2046de" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">01</text>
+<text x="95" y="62" fill="#2046de" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">MULTISCALE</text>
+<text x="41" y="106" fill="#102544" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">Wave encoder</text>
+<rect x="408" y="20" width="344" height="346" rx="17" fill="#ffffff" stroke="#dbE4ef" stroke-width="1"/>
+<rect x="429" y="42" width="42" height="28" rx="9" fill="#e0faf6" stroke="none" stroke-width="1"/>
+<text x="450" y="62" fill="#00847d" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">02</text>
+<text x="483" y="62" fill="#00847d" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">IN CONTEXT</text>
+<text x="429" y="106" fill="#102544" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">Frozen backbone</text>
+<rect x="796" y="20" width="344" height="346" rx="17" fill="#ffffff" stroke="#dbE4ef" stroke-width="1"/>
+<rect x="817" y="42" width="42" height="28" rx="9" fill="#fff0e9" stroke="none" stroke-width="1"/>
+<text x="838" y="62" fill="#c74b31" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">03</text>
+<text x="871" y="62" fill="#c74b31" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">CLASS EVIDENCE</text>
+<text x="817" y="106" fill="#102544" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">Wave decoder</text>
+<path d="M65 194L98 150L142 183L105 234L65 194L142 183M98 150L105 234" fill="none" stroke="#9ab2e7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="65" cy="194" r="12" fill="#2046de" stroke="white" stroke-width="3"/>
+<circle cx="98" cy="150" r="12" fill="#9fb7fa" stroke="white" stroke-width="3"/>
+<circle cx="142" cy="183" r="12" fill="#ff7855" stroke="white" stroke-width="3"/>
+<circle cx="105" cy="234" r="12" fill="#2046de" stroke="white" stroke-width="3"/>
+<path d="M166 191h31m-7 -7l7 7l-7 7" fill="none" stroke="#455d79" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="220" y="137" width="89" height="9" rx="3" fill="#2046de" stroke="none" stroke-width="1"/>
+<rect x="220" y="151" width="89" height="9" rx="3" fill="#2046de" stroke="none" stroke-width="1"/>
+<rect x="220" y="165" width="89" height="9" rx="3" fill="#2046de" stroke="none" stroke-width="1"/>
+<rect x="220" y="179" width="89" height="9" rx="3" fill="#2046de" stroke="none" stroke-width="1"/>
+<rect x="220" y="193" width="89" height="9" rx="3" fill="#00847d" stroke="none" stroke-width="1"/>
+<rect x="220" y="207" width="89" height="9" rx="3" fill="#00847d" stroke="none" stroke-width="1"/>
+<rect x="220" y="221" width="89" height="9" rx="3" fill="#00847d" stroke="none" stroke-width="1"/>
+<rect x="220" y="235" width="89" height="9" rx="3" fill="#ff7855" stroke="none" stroke-width="1"/>
+<text x="102" y="268" fill="#455d79" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle">Nodes</text>
+<text x="265" y="268" fill="#455d79" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle">8 views</text>
+<rect x="451" y="149" width="15" height="15" rx="3" fill="#5e82e7" stroke="none" stroke-width="1"/>
+<rect x="469" y="149" width="15" height="15" rx="3" fill="#d4e1ff" stroke="none" stroke-width="1"/>
+<rect x="487" y="149" width="15" height="15" rx="3" fill="#b2c5fb" stroke="none" stroke-width="1"/>
+<rect x="505" y="149" width="15" height="15" rx="3" fill="#5e82e7" stroke="none" stroke-width="1"/>
+<rect x="523" y="149" width="15" height="15" rx="3" fill="#d4e1ff" stroke="none" stroke-width="1"/>
+<rect x="451" y="167" width="15" height="15" rx="3" fill="#d4e1ff" stroke="none" stroke-width="1"/>
+<rect x="469" y="167" width="15" height="15" rx="3" fill="#b2c5fb" stroke="none" stroke-width="1"/>
+<rect x="487" y="167" width="15" height="15" rx="3" fill="#5e82e7" stroke="none" stroke-width="1"/>
+<rect x="505" y="167" width="15" height="15" rx="3" fill="#d4e1ff" stroke="none" stroke-width="1"/>
+<rect x="523" y="167" width="15" height="15" rx="3" fill="#b2c5fb" stroke="none" stroke-width="1"/>
+<rect x="451" y="185" width="15" height="15" rx="3" fill="#b2c5fb" stroke="none" stroke-width="1"/>
+<rect x="469" y="185" width="15" height="15" rx="3" fill="#5e82e7" stroke="none" stroke-width="1"/>
+<rect x="487" y="185" width="15" height="15" rx="3" fill="#d4e1ff" stroke="none" stroke-width="1"/>
+<rect x="505" y="185" width="15" height="15" rx="3" fill="#b2c5fb" stroke="none" stroke-width="1"/>
+<rect x="523" y="185" width="15" height="15" rx="3" fill="#5e82e7" stroke="none" stroke-width="1"/>
+<rect x="451" y="203" width="15" height="15" rx="3" fill="#50cbc2" stroke="none" stroke-width="1"/>
+<rect x="469" y="203" width="15" height="15" rx="3" fill="#d3f5f2" stroke="none" stroke-width="1"/>
+<rect x="487" y="203" width="15" height="15" rx="3" fill="#97ebdf" stroke="none" stroke-width="1"/>
+<rect x="505" y="203" width="15" height="15" rx="3" fill="#50cbc2" stroke="none" stroke-width="1"/>
+<rect x="523" y="203" width="15" height="15" rx="3" fill="#d3f5f2" stroke="none" stroke-width="1"/>
+<rect x="451" y="221" width="15" height="15" rx="3" fill="#d3f5f2" stroke="none" stroke-width="1"/>
+<rect x="469" y="221" width="15" height="15" rx="3" fill="#97ebdf" stroke="none" stroke-width="1"/>
+<rect x="487" y="221" width="15" height="15" rx="3" fill="#50cbc2" stroke="none" stroke-width="1"/>
+<rect x="505" y="221" width="15" height="15" rx="3" fill="#d3f5f2" stroke="none" stroke-width="1"/>
+<rect x="523" y="221" width="15" height="15" rx="3" fill="#97ebdf" stroke="none" stroke-width="1"/>
+<path d="M448 201H542" fill="none" stroke="#102544" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M558 191h29m-7 -7l7 7l-7 7" fill="none" stroke="#455d79" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="608" y="144" width="100" height="92" rx="16" fill="#102544" stroke="none" stroke-width="1"/>
+<path d="M642 183 V174 C642 153 674 153 674 174 V183" fill="none" stroke="#07cbc1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="633" y="180" width="50" height="37" rx="8" fill="#07cbc1" stroke="none" stroke-width="1"/>
+<circle cx="658" cy="196" r="5" fill="#102544" stroke="none" stroke-width="0"/>
+<path d="M658 197v8" fill="none" stroke="#102544" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="496" y="268" fill="#455d79" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle">Rows</text>
+<text x="658" y="268" fill="#455d79" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle">Shared TFM</text>
+<path d="M858 193C875 123 957 123 976 185" fill="none" stroke="#00847d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M962 175l14 10 5-17" fill="none" stroke="#00847d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M974 205C954 261 876 261 856 203" fill="none" stroke="#c74b31" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M852 218l4-15 14 7" fill="none" stroke="#c74b31" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="860" cy="192" r="22" fill="#2046de" stroke="white" stroke-width="3"/>
+<circle cx="974" cy="192" r="22" fill="#ff7855" stroke="white" stroke-width="3"/>
+<text x="860" y="200" fill="white" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">B</text>
+<text x="974" y="200" fill="white" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">A</text>
+<text x="915" y="169" fill="#00847d" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">+</text>
+<text x="915" y="233" fill="#c74b31" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">−</text>
+<path d="M1006 192h20m-7 -7l7 7l-7 7" fill="none" stroke="#455d79" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1040" y="165" width="60" height="13" rx="4" fill="#edf1f7" stroke="none" stroke-width="1"/>
+<rect x="1040" y="165" width="58" height="13" rx="4" fill="#ff7855" stroke="none" stroke-width="1"/>
+<rect x="1040" y="186" width="60" height="13" rx="4" fill="#edf1f7" stroke="none" stroke-width="1"/>
+<rect x="1040" y="186" width="27" height="13" rx="4" fill="#2046de" stroke="none" stroke-width="1"/>
+<rect x="1040" y="207" width="60" height="13" rx="4" fill="#edf1f7" stroke="none" stroke-width="1"/>
+<rect x="1040" y="207" width="13" height="13" rx="4" fill="#07cbc1" stroke="none" stroke-width="1"/>
+<text x="918" y="268" fill="#455d79" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle">Signed messages</text>
+<text x="1070" y="268" fill="#455d79" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle">Scores</text>
+<path d="M375 190h22m-7 -7l7 7l-7 7" fill="none" stroke="#455d79" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M763 190h22m-7 -7l7 7l-7 7" fill="none" stroke="#455d79" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M42 287h300" fill="none" stroke="#e2e9f3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="42" y="319" fill="#102544" font-family="Arial, sans-serif" font-size="20" font-weight="500" text-anchor="start">Keep local averages and</text>
+<text x="42" y="344" fill="#102544" font-family="Arial, sans-serif" font-size="20" font-weight="500" text-anchor="start">contrasts in 128 columns.</text>
+<path d="M430 287h300" fill="none" stroke="#e2e9f3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="430" y="319" fill="#102544" font-family="Arial, sans-serif" font-size="20" font-weight="500" text-anchor="start">Predict each row and fit</text>
+<text x="430" y="344" fill="#102544" font-family="Arial, sans-serif" font-size="20" font-weight="500" text-anchor="start">out-of-fold view weights.</text>
+<path d="M818 287h300" fill="none" stroke="#e2e9f3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="818" y="319" fill="#102544" font-family="Arial, sans-serif" font-size="20" font-weight="500" text-anchor="start">Use class relationships to</text>
+<text x="818" y="344" fill="#102544" font-family="Arial, sans-serif" font-size="20" font-weight="500" text-anchor="start">refine node predictions.</text>
+</svg>
